@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Modelos de IA</title>
+<link>https://github.com/grufian/apps-canal</link>
+<description>Lanzamientos de modelos de IA, resumidos cada mañana</description>
+<language>es</language>
+<item>
+<title>Claude Opus 5.6 y Sonnet 5.6, de Anthropic</title>
+<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="false">2026-12-21-claude-opus-sonnet-5-6</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<description>Según Anthropic, mejoran en programación y en tareas largas al mismo precio que los anteriores. Sonnet 5.6 ya es el modelo del plan gratuito y Opus 5.6 está en los de pago.</description>
+</item>
+<item>
+<title>GPT-Ada, de OpenAI, solo para unos pocos socios</title>
+<link>https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596</link>
+<guid isPermaLink="false">2026-12-21-gpt-ada</guid>
+<pubDate>Mon, 21 Dec 2026 15:39:00 +0000</pubDate>
+<description>Modelo avanzado que solo pueden usar unas pocas empresas y centros de investigación del programa Voyager. No hay fecha para el resto.</description>
+</item>
+<item>
+<title>INTELLECT-4, modelo abierto de Prime Intellect</title>
+<link>https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release</link>
+<guid isPermaLink="false">2026-12-20-intellect-4</guid>
+<pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+<description>Modelo abierto con licencia MIT, pensado para agentes y barato de usar por API. Se puede descargar, pero necesita un servidor con varias GPU.</description>
+</item>
+<item>
+<title>Gemini Helium, de Google</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+<guid isPermaLink="false">2026-12-18-gemini-helium</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>Modelo rápido que, según Google, iguala al anterior gastando más de un 40 % menos de tokens de salida. Ya está en la app de Gemini, también gratis.</description>
+</item>
+<item>
+<title>Mistral 5 Nano y Flash, en pruebas</title>
+<link>https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview</link>
+<guid isPermaLink="false">2026-12-17-mistral-5-nano-flash</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>Modelos europeos de texto e imagen que se pueden descargar, aunque requieren servidores potentes. También se usan por la API de Mistral.</description>
+</item>
+</channel>
+</rss>
