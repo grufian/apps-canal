@@ -6,6 +6,27 @@
 <description>Lanzamientos de modelos de IA, resumidos cada mañana</description>
 <language>es</language>
 <item>
+<title>Kimi K3.2 Flash, de Moonshot AI</title>
+<link>https://www.kimi.com/en/blog/kimi-k3-2-flash</link>
+<guid isPermaLink="false">2026-12-22-kimi-k3-2-flash</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<description>Primer modelo «Flash» de Kimi: más pequeño, rápido y barato, y entiende imágenes y vídeo. Ya está llegando a la web y a la app de Kimi. La API y la descarga abierta están anunciadas para las próximas semanas. La propia Moonshot dice que K3.1 Pro sigue siendo mejor en tareas difíciles.</description>
+</item>
+<item>
+<title>Voxtral 3.1, voz y transcripción de Mistral</title>
+<link>https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family</link>
+<guid isPermaLink="false">2026-12-21-voxtral-3-1</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<description>Cuatro modelos de audio europeos: tres pasan voz a texto, uno de ellos en directo, y otro lee textos en voz alta. Transcribir cuesta desde 0,0035 dólares por minuto. Están en pruebas públicas en la API de Mistral.</description>
+</item>
+<item>
+<title>GPT-6.2 Cyber, de OpenAI, solo para clientes autorizados</title>
+<link>https://openai.com/index/introducing-gpt-6-2-cyber/</link>
+<guid isPermaLink="false">2026-12-21-gpt-6-2-cyber</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<description>Modelo especializado en encontrar fallos de seguridad y corregirlos. Según OpenAI, es el más capaz que tiene para esa tarea. Solo lo pueden usar clientes seleccionados de su programa Daybreak Red.</description>
+</item>
+<item>
 <title>Claude Opus 5.6 y Sonnet 5.6, de Anthropic</title>
 <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
 <guid isPermaLink="false">2026-12-21-claude-opus-sonnet-5-6</guid>
