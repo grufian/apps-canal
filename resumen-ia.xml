@@ -6,6 +6,13 @@
 <description>Lanzamientos de modelos de IA, resumidos cada mañana</description>
 <language>es</language>
 <item>
+<title>Hy4.1 Flash, de Tencent, abierto y muy barato</title>
+<link>https://github.com/Tencent-Hunyuan/Hy4.1-flash</link>
+<guid isPermaLink="false">2026-12-24-hy4-1-flash</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<description>Mejora la versión anterior en tareas de oficina, en programación y en manejar el ordenador, al mismo precio, según Tencent. Entiende texto e imágenes. Se puede usar por API o descargar, aunque necesita un servidor con varias tarjetas gráficas.</description>
+</item>
+<item>
 <title>GLM-5.4, de Z.ai, ya se puede descargar</title>
 <link>https://huggingface.co/zai-org/GLM-5.4</link>
 <guid isPermaLink="false">2026-12-23-glm-5-4-abierto</guid>
@@ -18,6 +25,20 @@
 <guid isPermaLink="false">2026-12-22-kimi-k3-2-flash</guid>
 <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
 <description>Primer modelo «Flash» de Kimi: más pequeño, rápido y barato, y entiende imágenes y vídeo. Ya está llegando a la web y a la app de Kimi. La API y la descarga abierta están anunciadas para las próximas semanas. La propia Moonshot dice que K3.1 Pro sigue siendo mejor en tareas difíciles.</description>
+</item>
+<item>
+<title>Nemotron-Labs Dory2.0, de NVIDIA, pequeño y ajustable</title>
+<link>https://research.nvidia.com/labs/nemotron/dory2.0/</link>
+<guid isPermaLink="false">2026-12-22-nemotron-dory-2</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<description>Modelo abierto y pequeño que puede dar entre una y cuatro vueltas a cada respuesta: más vueltas, más acierto, según NVIDIA. Funciona en un ordenador con buena gráfica o en un Mac con chip de Apple. Está pensado sobre todo para inglés.</description>
+</item>
+<item>
+<title>ZONOS3-Small, de Zyphra, voz con licencia abierta</title>
+<link>https://zyphra.com/our-work/zonos3-small</link>
+<guid isPermaLink="false">2026-12-22-zonos3-small</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<description>Un solo modelo que lee textos en voz alta, transcribe y entiende audio. Es de descarga libre con licencia Apache 2.0, así que cualquier empresa puede usarlo en sus productos. Necesita una tarjeta gráfica de servidor.</description>
 </item>
 <item>
 <title>Voxtral 3.1, voz y transcripción de Mistral</title>
