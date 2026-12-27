@@ -6,6 +6,20 @@
 <description>Lanzamientos de modelos de IA, resumidos cada mañana</description>
 <language>es</language>
 <item>
+<title>HappyShrimp 2.0, de Alibaba, crea canciones de hasta diez minutos</title>
+<link>https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/</link>
+<guid isPermaLink="false">2026-12-25-happyshrimp-2</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<description>Genera canciones completas y puede imitar una voz a partir de una grabación, siempre que se tenga permiso de su dueño. También deja cambiar solo un trozo de la letra o la melodía. Se puede probar gratis en su web, con planes de pago desde 5 dólares al mes.</description>
+</item>
+<item>
+<title>SherryOmni 1.0, asistente de voz abierto hecho en España</title>
+<link>https://huggingface.co/valendra/sherryomni-1.0</link>
+<guid isPermaLink="false">2026-12-25-sherryomni-1</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<description>Lo ha creado Valendra Tech en Jerez de la Frontera y está pensado para el español de España, aunque entiende otros idiomas. Escucha, responde de viva voz y empieza a hablar antes de terminar de pensar la respuesta. La descarga es libre, pero necesita una tarjeta gráfica profesional.</description>
+</item>
+<item>
 <title>Ling-3.3-flash, de Ant Group, abierto y con licencia libre</title>
 <link>https://huggingface.co/inclusionAI/Ling-3.3-flash</link>
 <guid isPermaLink="false">2026-12-25-ling-3-3-flash</guid>
@@ -18,6 +32,13 @@
 <guid isPermaLink="false">2026-12-24-hy4-1-flash</guid>
 <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
 <description>Mejora la versión anterior en tareas de oficina, en programación y en manejar el ordenador, al mismo precio, según Tencent. Entiende texto e imágenes. Se puede usar por API o descargar, aunque necesita un servidor con varias tarjetas gráficas.</description>
+</item>
+<item>
+<title>Neutrino-2, de Fermion Research, razona en un portátil</title>
+<link>https://www.fermionresearch.com/research/neutrino-2/</link>
+<guid isPermaLink="false">2026-12-23-neutrino-2</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+<description>Versión comprimida de un modelo abierto, Inkling 2 Mini, que ocupa 4,8 GB y funciona en un MacBook Air o en un PC con gráfica NVIDIA de 8 GB. Es gratis para uso personal. Algunos usuarios avisan de que a veces se queda en bucle.</description>
 </item>
 <item>
 <title>GLM-5.4, de Z.ai, ya se puede descargar</title>
