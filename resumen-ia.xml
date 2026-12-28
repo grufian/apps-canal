@@ -118,6 +118,13 @@
 <description>Modelo rápido que, según Google, iguala al anterior gastando más de un 40 % menos de tokens de salida. Ya está en la app de Gemini, también gratis.</description>
 </item>
 <item>
+<title>TinyASR, de Telegram, pasa voz a texto sin internet</title>
+<link>https://huggingface.co/TelegramMessenger/TinyASR</link>
+<guid isPermaLink="false">2026-12-17-tinyasr</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>Modelos muy pequeños, de unos 35 MB, que transcriben en el propio móvil en 75 idiomas, español incluido. Según sus autores superan a los Whisper pequeños, aunque en español el reconocimiento de Apple acierta más. Son gratuitos y abiertos, con licencia GPL.</description>
+</item>
+<item>
 <title>Mistral 5 Nano y Flash, en pruebas</title>
 <link>https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview</link>
 <guid isPermaLink="false">2026-12-17-mistral-5-nano-flash</guid>
