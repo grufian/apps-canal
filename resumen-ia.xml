@@ -6,6 +6,20 @@
 <description>Lanzamientos de modelos de IA, resumidos cada mañana</description>
 <language>es</language>
 <item>
+<title>MiniCPM-o 5.5, de OpenBMB, ve, oye y habla a la vez</title>
+<link>https://huggingface.co/openbmb/MiniCPM-o-5_5</link>
+<guid isPermaLink="false">2026-12-29-minicpm-o-5-5</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<description>Asistente abierto que sigue vídeo y audio en directo mientras conversa y usa herramientas. Es gratis, con licencia Apache 2.0, y una versión reducida funciona en un Mac con 32 GB de memoria. Por ahora habla inglés y chino.</description>
+</item>
+<item>
+<title>MAGI-2.5, vídeos con sonido de hasta 30 segundos</title>
+<link>https://higgsfield.ai/magi/2-5</link>
+<guid isPermaLink="false">2026-12-28-magi-2-5</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<description>Modelo de Sand.ai que crea y edita vídeo en 1080p con diálogos, música y efectos. Solo está en la web de Higgsfield, con créditos gratis al registrarse. A la vez se ha abierto la descarga de MAGI-2, la versión anterior, pero solo para uso no comercial y con servidores enormes.</description>
+</item>
+<item>
 <title>Kimi K3.2 Flash ya se puede usar por API</title>
 <link>https://www.techflowpost.com/en-US/newsletter/151500/kimik32-flash-api-launch</link>
 <guid isPermaLink="false">2026-12-28-kimi-k3-2-flash-api</guid>
