@@ -6,6 +6,27 @@
 <description>Lanzamientos de modelos de IA, resumidos cada mañana</description>
 <language>es</language>
 <item>
+<title>Qwen-Image-3.5, de Alibaba, retoca imágenes sin estropearlas</title>
+<link>https://qwen.ai/blog?id=qwen-image-3.5</link>
+<guid isPermaLink="false">2026-12-30-qwen-image-3-5</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<description>Crea y edita imágenes, y según Alibaba conserva los detalles tras más de cien retoques seguidos. Combina hasta diez imágenes de referencia y genera fondos transparentes. Cuesta desde 0,012 dólares por imagen en su API y no se puede descargar.</description>
+</item>
+<item>
+<title>Qwen-Audio-4, de Alibaba, conversa y lee en 138 idiomas</title>
+<link>https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/</link>
+<guid isPermaLink="false">2026-12-30-qwen-audio-4</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<description>Tres modelos de voz: uno conversa en directo y escucha mientras habla, otro lee textos en 138 idiomas y otro transcribe. El de lectura es el primero en la clasificación de Artificial Analysis. Solo están en la API de Alibaba.</description>
+</item>
+<item>
+<title>SeedWorld 1.0, de ByteDance, crea mundos interactivos</title>
+<link>https://seed.bytedance.com/en/blog/world-model-seedworld-launch</link>
+<guid isPermaLink="false">2026-12-30-seedworld-1</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<description>Genera escenas en 3D con física y sonido que se manejan con teclado, ratón o instrucciones en lenguaje normal. También sirve para entrenar robots. De momento es una prueba para empresas invitadas, con lista de espera abierta.</description>
+</item>
+<item>
 <title>MiniCPM-o 5.5, de OpenBMB, ve, oye y habla a la vez</title>
 <link>https://huggingface.co/openbmb/MiniCPM-o-5_5</link>
 <guid isPermaLink="false">2026-12-29-minicpm-o-5-5</guid>
