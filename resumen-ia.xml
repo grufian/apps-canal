@@ -6,6 +6,27 @@
 <description>Lanzamientos de modelos de IA, resumidos cada mañana</description>
 <language>es</language>
 <item>
+<title>Grok 5, de SpaceX, en fase beta</title>
+<link>https://spacexsi.com/news/grok-5</link>
+<guid isPermaLink="false">2026-12-31-grok-5-beta</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description>El nuevo modelo principal de la antigua xAI da un gran salto: en la clasificación independiente de Artificial Analysis se acerca a los mejores de OpenAI, Google y Anthropic. Está pensado para programar, ingeniería y oficina. Hay que pedir acceso en grok.com.</description>
+</item>
+<item>
+<title>River-1-Base, un gigante abierto hecho por cuatro personas</title>
+<link>https://river.ai/river-1-base</link>
+<guid isPermaLink="false">2026-12-31-river-1-base</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description>River AI, de un cofundador de xAI, lo ha creado en unos 60 días y permite uso comercial. Según la empresa supera a modelos abiertos que costaron mucho más. Es un modelo base: no sirve para chatear tal cual, sino para que otros construyan encima, y necesita servidores enormes.</description>
+</item>
+<item>
+<title>Spacetimer, de Meta, vuelve a rodar un vídeo ya grabado</title>
+<link>https://huggingface.co/facebook/spacetimer</link>
+<guid isPermaLink="false">2026-12-31-spacetimer</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description>Cambia el movimiento de la cámara y el ritmo de un vídeo existente, por ejemplo para congelar la acción o pasarla a cámara lenta. Se puede descargar solo para investigación no comercial y necesita tarjetas gráficas de servidor.</description>
+</item>
+<item>
 <title>Qwen-Image-3.5, de Alibaba, retoca imágenes sin estropearlas</title>
 <link>https://qwen.ai/blog?id=qwen-image-3.5</link>
 <guid isPermaLink="false">2026-12-30-qwen-image-3-5</guid>
@@ -165,20 +186,6 @@
 <guid isPermaLink="false">2026-12-18-gemini-helium</guid>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
 <description>Modelo rápido que, según Google, iguala al anterior gastando más de un 40 % menos de tokens de salida. Ya está en la app de Gemini, también gratis.</description>
-</item>
-<item>
-<title>TinyASR, de Telegram, pasa voz a texto sin internet</title>
-<link>https://huggingface.co/TelegramMessenger/TinyASR</link>
-<guid isPermaLink="false">2026-12-17-tinyasr</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Modelos muy pequeños, de unos 35 MB, que transcriben en el propio móvil en 75 idiomas, español incluido. Según sus autores superan a los Whisper pequeños, aunque en español el reconocimiento de Apple acierta más. Son gratuitos y abiertos, con licencia GPL.</description>
-</item>
-<item>
-<title>Mistral 5 Nano y Flash, en pruebas</title>
-<link>https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview</link>
-<guid isPermaLink="false">2026-12-17-mistral-5-nano-flash</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Modelos europeos de texto e imagen que se pueden descargar, aunque requieren servidores potentes. También se usan por la API de Mistral.</description>
 </item>
 </channel>
 </rss>
