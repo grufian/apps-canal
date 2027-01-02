@@ -6,6 +6,20 @@
 <description>Lanzamientos de modelos de IA, resumidos cada mañana</description>
 <language>es</language>
 <item>
+<title>Neo-Flash y Neo-Lite, modelos abiertos de Arcee AI</title>
+<link>https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base</link>
+<guid isPermaLink="false">2027-01-01-arcee-neo</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+<description>Dos modelos estadounidenses que se pueden descargar y adaptar. Usan solo una pequeña parte de su tamaño en cada respuesta, lo que abarata su uso. Son modelos base: no sirven para chatear tal cual, y las versiones listas para conversar llegarán más adelante.</description>
+</item>
+<item>
+<title>Apodex Flash 1.0, pensado para la ciencia</title>
+<link>https://www.apodex.com/flash</link>
+<guid isPermaLink="false">2027-01-01-apodex-flash-1</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+<description>Modelo barato orientado a física y a la investigación científica, disponible por API desde 0,15 dólares por millón de tokens de entrada. Los resultados que publica la empresa son provisionales y nadie los ha confirmado todavía de forma independiente.</description>
+</item>
+<item>
 <title>Grok 5, de SpaceX, en fase beta</title>
 <link>https://spacexsi.com/news/grok-5</link>
 <guid isPermaLink="false">2026-12-31-grok-5-beta</guid>
@@ -172,20 +186,6 @@
 <guid isPermaLink="false">2026-12-20-intellect-4</guid>
 <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
 <description>Modelo abierto con licencia MIT, pensado para agentes y barato de usar por API. Se puede descargar, pero necesita un servidor con varias GPU.</description>
-</item>
-<item>
-<title>Muse Glimmer 1.5, de Meta, para programar en tu propio equipo</title>
-<link>https://research.meta.ai/blog/muse-glimmer-1-5</link>
-<guid isPermaLink="false">2026-12-18-muse-glimmer-1-5</guid>
-<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-<description>Modelo abierto y gratuito, con licencia Apache 2.0, pensado para programar sin depender de la nube. Entiende texto, imágenes y vídeo, y funciona en un PC o Mac potente con una sola tarjeta gráfica.</description>
-</item>
-<item>
-<title>Gemini Helium, de Google</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
-<guid isPermaLink="false">2026-12-18-gemini-helium</guid>
-<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-<description>Modelo rápido que, según Google, iguala al anterior gastando más de un 40 % menos de tokens de salida. Ya está en la app de Gemini, también gratis.</description>
 </item>
 </channel>
 </rss>
